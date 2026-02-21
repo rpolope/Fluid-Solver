@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Me\\Master\\M\u00E9todos Num\u00E9ricos\\Pr\u00E1ctica\\PracticaFluidos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E805DA11-5D30-4730-BD5C-4B2505BA4C35}|projects\\FluidSolver.vcxproj|D:\\Me\\Master\\M\u00E9todos Num\u00E9ricos\\Pr\u00E1ctica\\PracticaFluidos\\src\\solver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E805DA11-5D30-4730-BD5C-4B2505BA4C35}|projects\\FluidSolver.vcxproj|solutionrelative:src\\solver.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E805DA11-5D30-4730-BD5C-4B2505BA4C35}|projects\\FluidSolver.vcxproj|D:\\Me\\Master\\M\u00E9todos Num\u00E9ricos\\Pr\u00E1ctica\\PracticaFluidos\\src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E805DA11-5D30-4730-BD5C-4B2505BA4C35}|projects\\FluidSolver.vcxproj|solutionrelative:src\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "solver.cpp",
+              "DocumentMoniker": "D:\\Me\\Master\\M\u00E9todos Num\u00E9ricos\\Pr\u00E1ctica\\PracticaFluidos\\src\\solver.cpp",
+              "RelativeDocumentMoniker": "src\\solver.cpp",
+              "ToolTip": "D:\\Me\\Master\\M\u00E9todos Num\u00E9ricos\\Pr\u00E1ctica\\PracticaFluidos\\src\\solver.cpp",
+              "RelativeToolTip": "src\\solver.cpp",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAAABgBAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-01-05T16:52:39.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\Me\\Master\\M\u00E9todos Num\u00E9ricos\\Pr\u00E1ctica\\PracticaFluidos\\src\\main.cpp",
+              "RelativeDocumentMoniker": "src\\main.cpp",
+              "ToolTip": "D:\\Me\\Master\\M\u00E9todos Num\u00E9ricos\\Pr\u00E1ctica\\PracticaFluidos\\src\\main.cpp",
+              "RelativeToolTip": "src\\main.cpp",
+              "ViewState": "AgIAAP0AAAAAAAAAAADwvyEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-01-05T16:52:37.15Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
